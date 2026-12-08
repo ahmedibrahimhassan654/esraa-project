@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="صورة مدرس">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#bbf7d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="165" r="78" fill="#cbd5e1"/>
+  <ellipse cx="200" cy="430" rx="170" ry="150" fill="#94a3b8"/>
+  <circle cx="200" cy="160" r="62" fill="#fde6d2"/>
+  <ellipse cx="200" cy="145" rx="64" ry="58" fill="#4b3b2f"/>
+  <rect x="136" y="130" width="128" height="55" rx="28" fill="#4b3b2f"/>
+  <circle cx="178" cy="168" r="6" fill="#3b2f2a"/>
+  <circle cx="222" cy="168" r="6" fill="#3b2f2a"/>
+  <path d="M182 200 Q200 212 218 200" fill="none" stroke="#b07a6a" stroke-width="4" stroke-linecap="round"/>
+  <rect x="120" y="290" width="160" height="120" rx="18" fill="#22c55e"/>
+  <path d="M200 290 L228 340 L200 330 L172 340 Z" fill="#eff6ff"/>
+</svg>
